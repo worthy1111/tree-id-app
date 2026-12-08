@@ -1,0 +1,178 @@
+[
+  {
+    "key": "pawpaw",
+    "commonNames": ["Pawpaw", "Common pawpaw"],
+    "scientificName": "Asimina triloba",
+    "matchNames": ["Asimina triloba"],
+    "propagation": "Seed is the standard method — use fresh seed in fall or cold-stratify 90-100 days at ~40°F before spring sowing. Seed is recalcitrant: never let it dry out between harvest and stratifying/sowing. Named cultivars ('Sunflower', 'Susquehanna') must be grafted (whip-and-tongue or chip-bud) onto seedling rootstock — cuttings almost never root.",
+    "planting": "A native understory tree — part shade when young, full sun fine once established. Moist, well-drained, slightly acidic soil. Self-incompatible: you need two genetically distinct trees for fruit. Flowers are pollinated by flies and beetles, not bees, and natural pollination is often poor — hand-pollinating with a small paintbrush is commonly recommended for better fruit set.",
+    "harvesting": "Fruit ripens August-October depending on region and cultivar. Ripe when it yields to gentle pressure like a ripe pear and gives off a sweet banana-custard smell; ripe fruit often drops on its own. Very perishable — doesn't ship or store well, use within a few days.",
+    "otherUses": "Inner bark was historically woven into fiber cloth and cordage by Native Americans, and used by pioneers for stringing fish. Leaves, twigs, and seeds contain acetogenins (natural insecticidal/toxic compounds) — of research interest, not for casual home use.",
+    "wood": {
+      "density": "Very light and soft — specific gravity around 0.40 (about 25 lb/ft³) per the one source found; no second source confirmed this figure.",
+      "woodworking": "No commercial woodworking use — wood is pale greenish-yellow, soft, coarse-grained, and spongy, unsuitable for most construction or furniture work."
+    },
+    "symbolism": "No strong documented ancient or mythological symbolism found. Its real cultural weight is as Appalachian folk heritage — the old folk song \"Way down yonder in the pawpaw patch,\" and its 2009 designation as Ohio's official native fruit. Treat this as folk-cultural significance, not deep spiritual symbolism.",
+    "confidenceNote": "Symbolism section is thin by design — searched and found little; don't invent more."
+  },
+  {
+    "key": "arborvitae",
+    "commonNames": ["Arborvitae", "Eastern white cedar"],
+    "scientificName": "Thuja occidentalis",
+    "matchNames": ["Thuja occidentalis", "Thuja plicata", "Thuja"],
+    "propagation": "Hardwood/semi-hardwood cuttings taken late fall through winter (dormant). Take 4-6\" tips with a heel, dip in rooting hormone, keep humid until rooted (~2-3 months). One of the easiest conifers to clone — no grafting needed unless matching a patented cultivar.",
+    "planting": "Full sun to part shade; adaptable to a wide soil range but prefers moist, well-drained, alkaline-tolerant soil. Widely used for hedges/windbreaks — space 3-4 ft apart for a solid hedge.",
+    "harvesting": "Not a food crop. Boughs/foliage are harvested for aromatic oil distillation.",
+    "otherUses": "Oil distilled from the boughs is used in medicine, cleansers, soaps, and perfume. Caution: the oil contains thujone, which has GABA-receptor-antagonizing effects and can be toxic in quantity — reference only, not an endorsement of home use.",
+    "wood": {
+      "density": "Soft and light in weight, but very durable.",
+      "woodworking": "Naturally rot- and termite-resistant (thujaplicin compounds in old-growth heartwood have antifungal/antibacterial properties). Used for fence posts, log cabins, shingles, paneling, barrels and tubs, canoes, and historically railroad ties, utility poles, and small-boat planking."
+    },
+    "symbolism": "The genus name Thuja is Latin for \"tree of life\" — one account traces this to 1500s French botanists after the tree reached France; another ties it to a tea made from the aromatic leaves reputed to have cured scurvy in early travelers. The Ojibwe (Anishinaabe) regard the tree as a sacred gift, with its own sacred legends. Note: English \"cedar\" is used loosely for several unrelated genera — this Thuja/arborvitae \"tree of life\" tradition is a separate plant from the Juniperus virginiana (\"eastern red cedar\") entry below, which has its own, different Native symbolism.",
+    "confidenceNote": "Name-origin stories vary by source; presented as competing accounts, not a single settled fact."
+  },
+  {
+    "key": "corkscrew-willow",
+    "commonNames": ["Corkscrew willow", "Curly willow"],
+    "scientificName": "Salix matsudana",
+    "matchNames": ["Salix matsudana", "Salix babylonica", "Salix alba", "Salix"],
+    "propagation": "Hardwood cuttings, taken late winter/early spring while dormant. Willows root so readily that rooting hormone is optional — a stick pushed into moist soil, or left standing in water, will often root on its own within weeks.",
+    "planting": "Full sun; tolerates wet to moist soil well (classic streamside tree). Fast-growing but somewhat weak-wooded/brittle — plant away from structures. Root system is aggressive and water-seeking; keep well clear of septic lines and water/sewer pipes.",
+    "harvesting": "Not a food crop. Branches are cut for ornamental floral arrangements (the twisted form is the main appeal) and for basket weaving (\"withies\").",
+    "otherUses": "Willow bark and leaves contain salicin, the natural compound related to the active ingredient in aspirin — historically chewed or brewed as a pain reliever. Willow wood is traditionally used for divining rods and wands.",
+    "wood": {
+      "density": "Light and soft, roughly 0.40-0.60 g/cm³ depending on species — on the low end for hardwoods.",
+      "woodworking": "Machines poorly and cracks easily due to low density. Used for cricket bats (white willow specifically), baskets, crates, and utility furniture."
+    },
+    "symbolism": "Strongly tied to the underworld and the moon in Greek mythology — sacred to Hecate, Circe, Persephone, and Hera; Orpheus's lyre is said in some accounts to have been made of willow wood. Western folklore widely links willow to water, flexibility, healing, and grief/mourning (the weeping willow's long association with cemeteries). Popular folklore also claims willow wood used in a house brings bad luck and that the wood can \"keep a secret\" — these specific claims come from popular/esoteric sources without strong primary citation, so treat them as folklore, not documented history.",
+    "confidenceNote": "Underworld-goddess associations and water/grief symbolism are well attested; the \"bad luck in the house\" and \"keeps a secret\" claims are weaker, flagged in the text above."
+  },
+  {
+    "key": "bald-cypress",
+    "commonNames": ["Bald cypress"],
+    "scientificName": "Taxodium distichum",
+    "matchNames": ["Taxodium distichum"],
+    "propagation": "Seed — cold-stratify 30-60 days, sow in spring. Cuttings (semi-hardwood, with rooting hormone and mist) are possible but inconsistent outside a nursery mist system; seed is far more reliable for the straight species. Weeping/dwarf cultivars are grafted.",
+    "planting": "Thrives in wet/swampy soil but is surprisingly adaptable to average well-drained garden soil too. Full sun. Develops distinctive \"knees\" (above-ground root projections) in consistently wet sites.",
+    "harvesting": "Not a food crop; seeds/cones are eaten by wildlife.",
+    "otherUses": "Cypress \"knees\" are used decoratively — carved into lamps, souvenirs, and flower-arrangement bases.",
+    "wood": {
+      "density": "Soft and lightweight — about 32 lb/ft³, specific gravity ~0.42, Janka hardness 510 (roughly 60% softer than red oak).",
+      "woodworking": "Exceptional natural decay resistance (nicknamed \"eternal wood\" — century-old cypress water pipes have been found still functional). Used for outdoor construction, fencing, flooring, boat-building, and interior paneling. \"Pecky cypress\" (a fungus-marked variant with a distinctive pocked figure) is especially prized for decorative paneling."
+    },
+    "symbolism": "No strong documented ancient mythological symbolism found. Its cultural weight is more regional/aesthetic — Southern swamp landscapes built around bald cypress are often described as serene by day and \"spooky\" at dawn/dusk, but this is atmosphere, not established mythology.",
+    "confidenceNote": "Symbolism section is thin by design — if you find a Southern or Indigenous source with real cypress folklore, worth adding, but nothing solid turned up in today's search."
+  },
+  {
+    "key": "apple",
+    "commonNames": ["Apple", "Fuji apple"],
+    "scientificName": "Malus domestica",
+    "matchNames": ["Malus domestica", "Malus pumila", "Malus"],
+    "propagation": "Grafting (whip-and-tongue or budding) onto rootstock — apples don't come true from seed. Bench-graft dormant scion wood onto rootstock in late winter, or chip/T-bud in late summer. Rootstock choice controls size: M111 for a full-size/vigorous tree, M9/M26 for dwarfing.",
+    "planting": "Full sun, well-drained soil. Fuji specifically has poor self-fertility and needs a compatible second variety nearby for cross-pollination. Spacing depends on rootstock: dwarf ~8-10 ft, semi-dwarf ~12-15 ft, standard ~20-30 ft.",
+    "harvesting": "Fuji is a late-season apple, typically harvested October-November depending on region. Ripe when background skin color shifts and the fruit detaches with a gentle upward twist. Known for excellent cold-storage keeping quality — stores notably longer than most apple varieties.",
+    "otherUses": "Applewood is a well-known choice for smoking meats, prized for a mild, slightly sweet smoke flavor.",
+    "wood": {
+      "density": "Dense for a fruit-tree wood — specific gravity 0.61-0.83 (roughly 657-833 kg/m³), heavier than cherry.",
+      "woodworking": "Harder to work than most fruitwood, requiring very sharp tools; not an easy wood for beginners. Its fine texture suits small, high-detail work — knife handles, pens, bowls, spoons, small boxes — and its tonal qualities have made it a traditional choice for wind instruments."
+    },
+    "symbolism": "In Norse mythology, the apples of Idunn grant the gods eternal youth, linking the fruit broadly to immortality and fertility. In Greek myth, apples appear in the Golden Apples of the Hesperides and the Judgment of Paris (the \"apple of discord\"). In Western Christian tradition the apple became the conventional symbol of the Tree of Knowledge and the Fall — worth noting explicitly that Genesis itself never names the forbidden fruit as an apple; that identification is a later extra-biblical tradition, not in the Hebrew text. Separately, in Germanic/Teutonic tradition the apple tree was regarded as both the Tree of Knowledge and the Tree of Immortality.",
+    "confidenceNote": "The Genesis \"apple\" point is well-established biblical scholarship, worth keeping if this crosses over into any of the Gospel/Torah book projects."
+  },
+  {
+    "key": "pear",
+    "commonNames": ["Pear"],
+    "scientificName": "Pyrus communis",
+    "matchNames": ["Pyrus communis", "Pyrus"],
+    "propagation": "Grafting (whip-and-tongue or budding) onto rootstock, same timing as apple — dormant bench graft in late winter, or late-summer budding. Named varieties are typically grafted onto seedling pear or OHxF rootstock (quince rootstock for some varieties, with a compatible interstem if needed).",
+    "planting": "Full sun, well-drained soil — tolerates heavier/wetter soil better than apple does. Most varieties need a cross-pollinating partner variety. Spacing similar to apple, by rootstock.",
+    "harvesting": "Unusual among fruit: pears are best picked slightly underripe, while still firm, when they detach easily with an upward twist, then ripened off the tree at room temperature. Ripening on the tree makes the flesh gritty and mealy at the core — the opposite of how most fruit is handled.",
+    "otherUses": "Fermented into perry (pear cider), the pear's traditional alcoholic-beverage equivalent of apple cider.",
+    "wood": {
+      "density": "Dense, fine-grained — roughly 0.58-0.73 g/cm³ (about 38-45 lb/ft³).",
+      "woodworking": "Historically prized for woodwind instruments (recorders and similar), plus fine furniture, cabinetry, architectural millwork, turning, carving, and veneer. Tends to warp or crack during drying, so needs careful seasoning. \"Swiss pear\" (steamed, pink-toned pear wood) is especially valued for fine furniture and cabinetry."
+    },
+    "symbolism": "Thinly documented in Western sources — general folk association with fertility, and in some traditions with wisdom and spiritual knowledge, though the supporting sources found were weak. Separately, from general knowledge rather than today's search: in Chinese culture the pear carries a well-known pun-based taboo — splitting/sharing a pear (\"fēn lí\") sounds like the word for \"separation,\" so pears are traditionally not cut and shared between couples or close friends.",
+    "confidenceNote": "The Western 'wisdom/fertility' claim is weakly sourced. The Chinese pear-splitting taboo is from general knowledge, not verified in today's search — worth a dedicated search before using it in anything published."
+  },
+  {
+    "key": "japanese-maple",
+    "commonNames": ["Japanese maple"],
+    "scientificName": "Acer palmatum",
+    "matchNames": ["Acer palmatum"],
+    "propagation": "The straight green species grows from seed (cold-stratify 90-120 days; nicking/scarifying the seed coat helps). Named red/dissected cultivars need grafting (side-veneer or whip-and-tongue) onto A. palmatum seedling rootstock, done in winter under protected conditions — softwood cuttings under mist work for some cultivars but rooting percentage is unreliable without mist control.",
+    "planting": "Part shade preferred, especially in hot climates (afternoon shade prevents leaf scorch); full sun is tolerated in cooler, northern climates. Moist, well-drained, slightly acidic soil. Shallow root system — avoid deep cultivation nearby. Sensitive to road salt and strong wind.",
+    "harvesting": "Not a food crop — purely ornamental.",
+    "otherUses": "Some traditional Chinese and Japanese medicinal use is claimed for maple-leaf extracts (anti-inflammatory/antioxidant properties), but this claim is unsourced in reliable references — treat as a claim, not an established fact.",
+    "wood": {
+      "density": "Reported as dense and fine-grained, but this comes from a single lower-quality source not corroborated elsewhere — hold loosely.",
+      "woodworking": "Rarely used commercially: the trees don't typically grow straight or tall enough to provide usable lumber, so wood use stays essentially nonexistent compared to its huge ornamental role."
+    },
+    "symbolism": "Deeply embedded in Japanese art and literary culture — the tree (called \"momiji\" in its autumn-color context) has been the subject of poetry, painting, and drama for centuries, and autumn maple-viewing (momiji-gari) is a major traditional seasonal practice comparable to spring cherry-blossom viewing. Commonly described as symbolizing elegance, beauty, and tranquility in Japanese culture, though that specific characterization comes from a commercial source, not a scholarly one.",
+    "confidenceNote": "Wood-density/use claims are weak — flagged above. Cultural/symbolic material is on firmer ground."
+  },
+  {
+    "key": "mulberry",
+    "commonNames": ["Mulberry"],
+    "scientificName": "Morus alba",
+    "matchNames": ["Morus alba", "Morus rubra", "Morus nigra", "Morus"],
+    "propagation": "Hardwood cuttings, 8-12\", taken late winter while dormant — root readily in soil outdoors with no mist needed; softwood cuttings in summer under mist also work. Seed works for the straight species but won't come true to a named variety (e.g. 'Illinois Everbearing', 'Pakistan').",
+    "planting": "Full sun; highly adaptable to many soil types; fast-growing and drought-tolerant once established. Fruiting trees can stain patios and walkways heavily when berries drop — fruitless ornamental cultivars exist specifically to avoid this mess.",
+    "harvesting": "Berries ripen over an extended period rather than all at once. Best harvested by laying a sheet or tarp under the tree and shaking the branches — ripe berries detach very easily and bruise badly if hand-picked. Despite the name, white mulberry (Morus alba) fruit can be white, pink, or deep purple depending on the cultivar.",
+    "otherUses": "Historically the primary food source for silkworms (Bombyx mori) — Morus alba leaves specifically are the classic feedstock of the silk industry across Asia (and were planted for an attempted American silk industry in colonial times). Inner bark has traditionally been used for cordage and for papermaking in parts of Asia, including Japanese washi paper.",
+    "wood": {
+      "density": "Fairly heavy — roughly comparable to red oak, around 690 kg/m³ (about 43 lb/ft³), though estimates vary by source and moisture content.",
+      "woodworking": "Rot-resistant, suited to outdoor use — fence posts, tool handles, turning blanks, small rustic furniture. Can crack during drying and dulls tools faster than many hardwoods; harder to source as wide, flat lumber than oak, maple, cherry, or walnut."
+    },
+    "symbolism": "No strong documented mythology found for the tree itself in today's search. From general knowledge rather than today's sources: in Greek mythology, the mulberry appears in the story of Pyramus and Thisbe — the berries are said to have changed from white to dark red/black, stained by the lovers' blood, explaining why ripe mulberries darken. Separately, the tree carries major cultural weight in China through its central role in the historical silk trade.",
+    "confidenceNote": "The Pyramus-and-Thisbe myth is a real, well-known classical story from general knowledge, not from today's search — worth a quick verification pass before using it in published material."
+  },
+  {
+    "key": "fig",
+    "commonNames": ["Fig", "Common fig"],
+    "scientificName": "Ficus carica",
+    "matchNames": ["Ficus carica"],
+    "propagation": "Hardwood cuttings, 8-12\", taken late winter/early spring while dormant — the easiest woody plant to propagate this way, rooting readily in soil, a pot, or even a jar of water. Air layering also works well for a larger plant faster. Seed is almost never used for named varieties.",
+    "planting": "Full sun, well-drained soil; tolerates poor soil and drought once established. In colder climates (roughly below zone 7) needs winter protection — wrapping, burying the whole plant, or container culture brought indoors — since it's only marginally hardy. Common fig varieties are self-fertile and don't need a pollinator wasp, unlike wild/Smyrna-type figs, which have a famously specialized fig-wasp relationship.",
+    "harvesting": "Ripe figs droop and soften, often developing a small crack or a \"weeping\" drop of nectar at the eye. Figs do not ripen further once picked, so only pick fully ripe fruit. Very perishable — best used within a day or two unless dried.",
+    "otherUses": "The milky latex sap is traditionally used in some cultures as a meat tenderizer or rennet substitute in cheesemaking; the sap can also irritate skin during harvest. Dried figs were historically an important preserved winter food staple across the Mediterranean.",
+    "wood": {
+      "density": "No solid figures found — the tree's practical value is overwhelmingly in the fruit, not the timber.",
+      "woodworking": "Essentially no established commercial woodworking use. One unverified claim ties Egyptian mummy caskets to \"sycamore fig\" wood — but that refers to Ficus sycomorus, a different, related species, not the common edible fig (Ficus carica)."
+    },
+    "symbolism": "Extensively documented in biblical and Near Eastern tradition. Frequently paired with the grapevine as a symbol of peace, security, and prosperity (\"every man under his own vine and fig tree,\" e.g. Micah 4:4, 1 Kings 4:25). Fig leaves are what Adam and Eve use to cover themselves in Genesis 3:7. Jesus's cursing of the barren fig tree (Mark 11:12-14, 20-21) is read as a symbol of judgment on hollow or fruitless religious practice, and the fig tree's budding is used as a parable image for recognizing end-times signs (Matthew 24:32-33). Separately, in Egyptian mythology the related sycamore fig (Ficus sycomorus, not this species) was associated with the goddess Hathor.",
+    "confidenceNote": "Biblical symbolism is well and directly documented — strongest-sourced entry on this whole list. The Egyptian-casket wood claim is explicitly flagged as thin and about a different species."
+  },
+  {
+    "key": "eastern-red-cedar",
+    "commonNames": ["Eastern red cedar", "Red juniper"],
+    "scientificName": "Juniperus virginiana",
+    "matchNames": ["Juniperus virginiana"],
+    "propagation": "Semi-hardwood/hardwood cuttings, fall through winter (dormant-ish wood), with rooting hormone and bottom heat — slower than arborvitae, expect 2-4 months. Seed is viable but has a hard seed coat plus embryo dormancy, typically needing scarification plus 60-90 days cold stratification, with germination still sometimes erratic across more than one season. Named cultivars ('Taylor', 'Grey Owl') are propagated from cuttings, not seed.",
+    "planting": "Extremely adaptable — tolerates poor, rocky, or alkaline soil and drought; full sun. A classic pioneer species on abandoned fields. Note: despite the common name, this is a juniper, not a true cedar (Cedrus) and not the same genus as arborvitae (Thuja) above — English \"cedar\" covers several unrelated genera.",
+    "harvesting": "Not a food crop at home scale. Berries (technically cones) are eaten by birds and can be used in small quantities for culinary flavoring, though J. virginiana berries are more bitter/resinous than the European Juniperus communis typically used commercially for gin.",
+    "otherUses": "Boughs/foliage are burned as ceremonial smudge/purification incense in various Native American traditions. Wood was historically used to mark tribal hunting-territory boundary poles. Aromatic heartwood is traditionally used to line cedar chests and closets as a natural moth repellent.",
+    "wood": {
+      "density": "Durable, aromatic reddish heartwood with pale sapwood.",
+      "woodworking": "Naturally rot- and insect-resistant. Used for fence posts, cedar chests/closet lining, and historically pencils (once a major use, before supply dwindled). Prized for traditional bow-making — both English longbows/flatbows and Native American sinew-backed bows."
+    },
+    "symbolism": "Regarded in several Native American traditions as a tree of life, used in purification and smudging ceremonies. Some traditions reportedly consider it bad luck to cut one down, believing it holds ancestral spirit — this specific claim comes from a less rigorous source and should be checked against tribe-specific ethnobotanical literature before treating as universal. Baton Rouge, Louisiana's name (\"red stick\") is popularly linked to red cedar boundary poles, though sources gave mildly conflicting accounts of the exact origin story.",
+    "confidenceNote": "Purification/tree-of-life role is well attested across multiple sources; the 'bad luck to cut down' and exact Baton Rouge etymology are weaker, flagged above."
+  },
+  {
+    "key": "american-holly",
+    "commonNames": ["American holly"],
+    "scientificName": "Ilex opaca",
+    "matchNames": ["Ilex opaca"],
+    "propagation": "Semi-hardwood cuttings, late summer/fall, with a stronger rooting hormone concentration (higher IBA) — can take several months to root. This is the standard method since holly is dioecious (separate male/female plants) and seedlings won't reliably give you the sex or cultivar you want. Seed has deep dormancy (often 2-3 years of stratification) and you can't tell sex until the seedling eventually flowers years later.",
+    "planting": "Tolerates full sun to part shade; adaptable soil; slow-growing evergreen. Dioecious — you need both a male pollinator and a female plant to get the classic red berries.",
+    "harvesting": "Berries are toxic to humans and pets if eaten in quantity (rarely fatal). Branches and berried sprigs are cut for ornamental greenery, especially around Christmas, and for wreaths.",
+    "otherUses": "Native Americans used preserved holly berries as decorative/trade buttons, much sought after by other tribes. Some accounts say Native American women wore holly sprigs during childbirth, believing it eased pain — a less rigorously sourced claim.",
+    "wood": {
+      "density": "Tough and hard but not structurally strong; growth rings almost indistinct.",
+      "woodworking": "One of the whitest woods in nature — white sapwood and ivory-white heartwood, used almost entirely for specialty decorative work: inlays, furniture handles, novelties, wood engraving and carving. When dyed black, it has historically substituted for ebony — piano keys, violin pegs, and fingerboards."
+    },
+    "symbolism": "Its link to Christmas is well documented but inherited, not original: when Pilgrims arrived in 1620, American holly's evergreen leaves and red berries reminded them of European holly (Ilex aquifolium), already a centuries-old Christmas symbol in England. European tradition (about the European species, not directly the American one) holds that cutting down a whole holly tree is bad luck and that witches avoid flying over holly hedges.",
+    "confidenceNote": "Christmas association and its English origin are solid. Specific American-holly-only folklore (beyond the inherited Christmas link) is thin — most lore found is about the unrelated European species."
+  }
+]

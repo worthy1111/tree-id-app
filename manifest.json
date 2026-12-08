@@ -1,0 +1,9 @@
+{
+  "name": "Tree & Plant ID",
+  "short_name": "Plant ID",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#2e5e3e",
+  "icons": []
+}

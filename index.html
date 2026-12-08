@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Tree & Plant ID</title>
+<link rel="manifest" href="manifest.json">
+<style>
+  :root {
+    --green: #2e5e3e;
+    --green-dark: #1f4229;
+    --bg: #f5f3ee;
+    --card: #ffffff;
+    --text: #222;
+    --muted: #666;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding-bottom: 40px;
+  }
+  header {
+    background: var(--green);
+    color: white;
+    padding: 18px 20px;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 20px; font-weight: 600; }
+  header p { margin: 4px 0 0; font-size: 13px; opacity: 0.85; }
+  main { max-width: 480px; margin: 0 auto; padding: 16px; }
+
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+
+  #setup-card { display: none; }
+  #setup-card.show { display: block; }
+  #setup-card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 8px;
+  }
+  #setup-card label { font-size: 13px; color: var(--muted); }
+  #setup-card .hint { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+  #setup-card a { color: var(--green); }
+
+  .photo-slot {
+    border: 2px dashed #bbb;
+    border-radius: 12px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: var(--muted);
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    background: #fafaf8;
+  }
+  .photo-slot img {
+    width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;
+  }
+  .photo-slot .plus { font-size: 36px; line-height: 1; }
+  .photo-slot .label { font-size: 13px; margin-top: 4px; }
+  input[type=file] { display: none; }
+
+  .organ-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+  }
+  .organ-btn {
+    flex: 1;
+    min-width: 70px;
+    padding: 8px 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: white;
+    font-size: 13px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+  }
+  .organ-btn.active {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+  }
+
+  button.primary {
+    width: 100%;
+    margin-top: 14px;
+    padding: 14px;
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.primary:disabled { background: #aaa; cursor: not-allowed; }
+  button.secondary {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .result {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+  }
+  .result:last-child { border-bottom: none; }
+  .result img { width: 64px; height: 64px; border-radius: 8px; object-fit: cover; flex-shrink: 0; }
+  .result .names { flex: 1; }
+  .result .sci { font-style: italic; font-weight: 600; font-size: 15px; }
+  .result .common { font-size: 13px; color: var(--muted); }
+  .result .score {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--green);
+    white-space: nowrap;
+  }
+
+  .status {
+    text-align: center;
+    padding: 20px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .error {
+    background: #fdecea;
+    color: #9c3324;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 12px;
+  }
+
+  .history-item {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+  }
+  .history-item:last-child { border-bottom: none; }
+  .history-item img { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; }
+  .history-item .sci { font-style: italic; font-size: 14px; }
+  .history-item .date { font-size: 11px; color: var(--muted); }
+
+  .link-row { text-align: center; margin-top: 10px; }
+  .link-row a { font-size: 13px; color: var(--muted); text-decoration: underline; cursor: pointer; }
+
+  .profile-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 4px; }
+  .profile-header h3 { margin: 0; font-size: 16px; font-style: italic; }
+  .profile-common { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+  .profile-section { margin-top: 12px; }
+  .profile-section h4 {
+    margin: 0 0 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--green);
+  }
+  .profile-section p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--text); }
+  .profile-confidence {
+    margin-top: 12px;
+    padding: 8px 10px;
+    background: #fbf6e8;
+    border-radius: 8px;
+    font-size: 12px;
+    color: #7a6a2e;
+    line-height: 1.4;
+  }
+  .profile-missing { font-size: 14px; color: var(--muted); line-height: 1.5; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌳 Tree &amp; Plant ID</h1>
+  <p>Photo-based identification, powered by Pl&#257;ntNet</p>
+</header>
+
+<main>
+
+  <div class="card" id="setup-card">
+    <label for="api-key-input">Pl&#257;ntNet API key</label>
+    <input type="text" id="api-key-input" placeholder="Paste your free API key here">
+    <div class="hint">
+      Get a free key at
+      <a href="https://my.plantnet.org/" target="_blank">my.plantnet.org</a>
+      &mdash; sign up, then copy the key from your account page. It's saved only in this
+      browser, never sent anywhere except to Pl&#257;ntNet.
+    </div>
+    <button class="primary" id="save-key-btn" style="margin-top:12px;">Save key</button>
+  </div>
+
+  <div class="card">
+    <div class="photo-slot" id="photo-slot">
+      <div id="photo-placeholder">
+        <div class="plus">+</div>
+        <div class="label">Tap to take or choose a photo</div>
+      </div>
+      <img id="photo-preview" style="display:none;">
+    </div>
+    <input type="file" id="photo-input" accept="image/*" capture="environment">
+
+    <div class="organ-row" id="organ-row">
+      <div class="organ-btn active" data-organ="auto">Auto</div>
+      <div class="organ-btn" data-organ="leaf">Leaf</div>
+      <div class="organ-btn" data-organ="flower">Flower</div>
+      <div class="organ-btn" data-organ="fruit">Fruit</div>
+      <div class="organ-btn" data-organ="bark">Bark</div>
+    </div>
+
+    <button class="primary" id="identify-btn" disabled>Identify</button>
+    <button class="secondary" id="change-key-link" style="display:none;">Change API key</button>
+  </div>
+
+  <div class="card" id="results-card" style="display:none;">
+    <div id="results-inner"></div>
+  </div>
+
+  <div class="card" id="profile-card" style="display:none;">
+    <div id="profile-inner"></div>
+  </div>
+
+  <div class="card" id="history-card" style="display:none;">
+    <h3 style="margin:0 0 8px; font-size:15px;">Recent IDs</h3>
+    <div id="history-inner"></div>
+  </div>
+
+  <div class="link-row">
+    <a id="clear-history-link">Clear history</a>
+  </div>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
